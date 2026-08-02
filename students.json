@@ -1,0 +1,16 @@
+[
+    {
+        "ID": 101,
+        "Name": "Padam Pathak",
+        "Age": 21,
+        "Course": "BCA",
+        "PhoneNo.": 3878655898
+    },
+    {
+        "ID": 102,
+        "Name": "Om Saxena",
+        "Age": 19,
+        "Course": "BCA",
+        "PhoneNo.": 38584784322
+    }
+]
